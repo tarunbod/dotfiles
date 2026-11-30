@@ -18,6 +18,7 @@
     "slack"
     "spotify"
     "t3-code"
+    "tailscale-app"
     "terminal-browser"
     "utm"
     "wireshark-app"
