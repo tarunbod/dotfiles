@@ -23,6 +23,7 @@
     "orbstack"
     "raycast"
     "rectangle"
+    "rex"
   ];
 
   environment.systemPackages = [
