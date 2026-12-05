@@ -64,7 +64,9 @@ vim.call("plug#", "HakonHarnes/img-clip.nvim")
 vim.call("plug#", "stevearc/dressing.nvim")
 vim.call("plug#", "MunifTanjim/nui.nvim")
 vim.call("plug#", "folke/snacks.nvim")
-vim.call("plug#", "dmtrKovalenko/fff.nvim", { ["do"] = "cargo build -r" })
+vim.call("plug#", "dmtrKovalenko/fff.nvim", { ["do"] = function()
+  require("fff.download").download_or_build_binary()
+end })
 
 vim.call("plug#end")
 
